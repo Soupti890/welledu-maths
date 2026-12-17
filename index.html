@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sattwik Mallick – Mathematics Tutor</title>
+<meta name="claude:search" content="Tech-styled tutoring website of Sattwik Mallick, a mathematics teacher from Kolkata, offering school, college and university mathematics lessons. Includes a Math Lab with animated unit circle, derivative tangent and wave tools, credentials, teaching experience and contact buttons. Also called math tutor portfolio or maths teacher page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+:root{--bg:#0a1020;--bg2:#101a30;--ink:#e8eefc;--mute:#9aa9c8;--line:#233252;--cy:#2fe0ff;--am:#ffb627;--pk:#ff5d8f;--btn:#0a1020;box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f7fd;--bg2:#ffffff;--ink:#0d1b3a;--mute:#4a5878;--line:#cbd6ea;--cy:#006f8a;--am:#b87400;--pk:#c4235c;--btn:#ffffff;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f3f7fd;--bg2:#ffffff;--ink:#0d1b3a;--mute:#4a5878;--line:#cbd6ea;--cy:#006f8a;--am:#b87400;--pk:#c4235c;--btn:#ffffff;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 Sora,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:800}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem;position:relative}
+nav.top{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+nav.top div{display:flex;gap:1.1rem;font-size:.9rem}
+nav.top a{text-decoration:none;color:var(--mute)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60rem 30rem at 85% -10%,color-mix(in srgb,var(--cy) 22%,transparent),transparent),var(--bg)}
+#sym{position:absolute;inset:0;pointer-events:none}
+#sym span{position:absolute;bottom:-3rem;color:var(--cy);opacity:.18;font:700 2rem "JetBrains Mono",monospace;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-120vh) rotate(25deg)}}
+.hero .wrap{padding-bottom:4rem}
+.hero h1{font-size:clamp(2.3rem,7.5vw,4.4rem);letter-spacing:-.03em;max-width:15ch;margin-top:1.5rem}
+.hero h1 em{font-style:normal;color:var(--cy)}
+.lead{color:var(--mute);max-width:34rem;margin:1.2rem 0 1.5rem;font-size:1.1rem}
+.term{background:var(--bg2);border:1px solid var(--line);border-radius:.6rem;max-width:32rem;font-size:.88rem;overflow:hidden;margin-bottom:1.5rem}
+.term .bar{display:flex;gap:.4rem;padding:.55rem .8rem;border-bottom:1px solid var(--line)}
+.term .bar i{width:.65rem;height:.65rem;border-radius:50%;background:var(--pk)}
+.term .bar i:nth-child(2){background:var(--am)}.term .bar i:nth-child(3){background:var(--cy)}
+.term pre{margin:0;padding:.9rem 1rem;white-space:pre-wrap;color:var(--mute)}
+.term b{color:var(--cy)}.term u{text-decoration:none;color:var(--am)}
+.cur{display:inline-block;width:.55em;height:1em;background:var(--cy);vertical-align:-.15em;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:.5rem;font:700 .95rem Sora,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--bg2);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cy)}
+.btn.p{background:var(--am);color:#0a1020;border-color:var(--am)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.chips span{border:1px solid var(--line);background:var(--bg2);border-radius:2rem;padding:.25rem .8rem;font-size:.8rem;color:var(--mute)}
+.chips b{color:var(--cy)}
+section{padding:3.5rem 0}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);margin-bottom:.6rem;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:0 0 1.6rem;max-width:36rem}
+.lab{background:var(--bg2);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
+.tabs button{font:600 .85rem "JetBrains Mono",monospace;background:transparent;color:var(--mute);border:1px solid var(--line);padding:.5rem .9rem;border-radius:.4rem;cursor:pointer}
+.tabs button[aria-selected="true"]{color:#0a1020;background:var(--cy);border-color:var(--cy)}
+canvas{width:100%;display:block;border-radius:.5rem;background:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:.8rem;font-size:.85rem;color:var(--mute)}
+.ctl input{accent-color:var(--am);width:9rem}
+.ctl button{font:600 .8rem "JetBrains Mono",monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:.4rem;padding:.4rem .8rem;cursor:pointer}
+.grid3{display:grid;gap:1rem}
+@media(min-width:48rem){.grid3{grid-template-columns:repeat(3,1fr)}.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}}
+.card{background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--cy);border-radius:.6rem;padding:1.3rem}
+.card:nth-child(2){border-top-color:var(--am)}.card:nth-child(3){border-top-color:var(--pk)}
+.card h3{font-size:1.3rem;margin-bottom:.4rem}
+.card p{margin:0 0 .6rem;color:var(--mute);font-size:.95rem}
+.card code{display:block;font:.82rem/1.7 "JetBrains Mono",monospace;color:var(--cy)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.list span{display:block;color:var(--mute);font-size:.85rem}
+.list b{color:var(--cy)}
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+footer{padding:1.5rem 0;color:var(--mute);font-size:.85rem;text-align:center}
+.chips .hot{border-color:var(--am);color:var(--am)}.chips .hot b{color:var(--am)}
+.seats{display:grid;gap:1.5rem;align-items:center}
+@media(min-width:48rem){.seats{grid-template-columns:1.1fr 1fr}}
+.sgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem;max-width:22rem}
+.sgrid i{aspect-ratio:1;border-radius:.5rem .5rem .25rem .25rem;border:2px solid var(--cy);background:color-mix(in srgb,var(--cy) 14%,transparent);animation:sp 2.4s ease-in-out infinite}
+.sgrid i:nth-child(3n){animation-delay:.6s}.sgrid i:nth-child(3n+1){animation-delay:1.2s}
+@keyframes sp{50%{background:var(--am);border-color:var(--am)}}
+.tag{display:inline-block;border:1px solid var(--am);color:var(--am);border-radius:2rem;padding:.2rem .8rem;font-size:.8rem;margin-bottom:.8rem}
+.ig{background:linear-gradient(45deg,#f9a03f,#e4405f,#8a3ab9);color:#fff;border-color:transparent}
+.hero::after{content:"";position:absolute;width:38rem;height:38rem;right:-14rem;top:-12rem;background:conic-gradient(from 0deg,var(--cy),var(--pk),var(--am),var(--cy));filter:blur(90px);opacity:.3;border-radius:50%;animation:spin 18s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .wrap{z-index:1}
+.hero h1 em{background:linear-gradient(90deg,var(--cy),var(--pk),var(--am));-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--am);color:var(--am);border-radius:2rem;padding:.3rem .9rem;font-size:.78rem;background:color-mix(in srgb,var(--am) 10%,transparent)}
+.badge i{width:.5rem;height:.5rem;border-radius:50%;background:var(--am);animation:bl 1.2s steps(1) infinite}
+.mq{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2);padding:.8rem 0;white-space:nowrap}
+.mq div{display:inline-block;animation:mq 30s linear infinite;font:700 .95rem "JetBrains Mono",monospace;color:var(--mute)}
+.mq b{color:var(--cy);margin:0 1.1rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+.why{display:grid;gap:1rem}
+@media(min-width:48rem){.why{grid-template-columns:repeat(4,1fr)}}
+.why div{background:var(--bg2);border:1px solid var(--line);border-radius:.8rem;padding:1.2rem;transition:transform .2s,border-color .2s}
+.why div:hover{transform:translateY(-4px);border-color:var(--cy)}
+.why big{display:block;font:800 2.6rem/1.1 Sora,sans-serif;letter-spacing:-.03em;background:linear-gradient(90deg,var(--cy),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.why p{margin:.4rem 0 0;color:var(--mute);font-size:.9rem}
+.stick{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));z-index:20;text-align:center;padding:.9rem;border-radius:.7rem;background:var(--am);color:#0a1020;font:800 .95rem Sora,sans-serif;text-decoration:none;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+@media(min-width:48rem){.stick{display:none}}
+footer{padding-bottom:5.5rem}
+@media(prefers-reduced-motion:reduce){.hero::after,.mq div,.badge i{animation:none}}
+@media(prefers-reduced-motion:reduce){.sgrid i{animation:none}}
+@media(prefers-reduced-motion:reduce){#sym{display:none}.cur{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="hero">
+<div id="sym" aria-hidden="true"></div>
+<div class="wrap">
+<nav class="top"><b class="mono">Well Edu · Maths</b><div><a href="#lab">Math Lab</a><a href="#lessons">Lessons</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<div class="badge mono"><i></i>Limited seats open · Well Edu Maths</div>
+<h1>Maths feels hard? It was probably <em>taught badly.</em></h1>
+<p class="lead">I’m Sattwik Mallick, Maths faculty at Well Edu. I cracked IIT JAM with AIR 773 and qualified CSIR NET. Now I teach school, college and university maths with live animations, in small batches.</p>
+<div class="term mono"><div class="bar"><i></i><i></i><i></i></div>
+<pre><b>$</b> teach --level <u>"school | college | university"</u>
+<b>&gt;</b> <span id="ty"></span><span class="cur"></span></pre></div>
+<div class="btns"><a class="btn p" href="https://wa.me/918900199721?text=Hello%20Sattwik%2C%20I%20want%20to%20book%20a%20Mathematics%20lesson.">Grab my seat on WhatsApp</a><a class="btn" href="#lab">Try the Math Lab</a></div>
+<div class="chips mono"><span><b>AIR 773</b> IIT JAM</span><span><b>CSIR NET</b> 2024</span><span><b>9.19</b> MSc CGPA</span><span><b>NBHM</b> cleared</span><span class="hot"><b>Limited seats</b> per batch</span></div>
+</div></div>
+
+<div class="mq" aria-hidden="true"><div><b>∑</b>Algebra<b>∫</b>Calculus<b>π</b>Trigonometry<b>∂</b>Real Analysis<b>λ</b>Linear Algebra<b>θ</b>Topology<b>√</b>Probability<b>∞</b>IIT JAM · CSIR NET · NBHM<b>∑</b>Algebra<b>∫</b>Calculus<b>π</b>Trigonometry<b>∂</b>Real Analysis<b>λ</b>Linear Algebra<b>θ</b>Topology<b>√</b>Probability<b>∞</b>IIT JAM · CSIR NET · NBHM</div></div>
+
+<section id="why"><div class="wrap">
+<h2>Why students pick Well Edu Maths</h2>
+<p class="sub">Real numbers from my own journey, not made-up promises.</p>
+<div class="why">
+<div><big>773</big><p>All India Rank in IIT JAM Mathematics, 2021</p></div>
+<div><big>9.19</big><p>CGPA in MSc Mathematics at RKMVERI</p></div>
+<div><big>3</big><p>Levels taught: school, college and university</p></div>
+<div><big>7</big><p>Teaching and subject-expert roles, including Physics Wallah</p></div>
+</div></div></section>
+
+<section id="lab"><div class="wrap">
+<h2>Math Lab</h2>
+<p class="sub">The same animated tools I use in lessons. Pick one and play with it.</p>
+<div class="lab">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="circle">unit_circle</button>
+<button role="tab" aria-selected="false" data-t="tan">derivative</button>
+<button role="tab" aria-selected="false" data-t="wave">waves</button>
+</div>
+<canvas id="cv" aria-label="Animated mathematics tool"></canvas>
+<div class="ctl" id="ctl"></div>
+</div></div></section>
+
+<section id="lessons" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+<h2>What I teach</h2>
+<p class="sub">One teacher for every stage, so you never have to restart with someone new.</p>
+<div class="grid3">
+<div class="card"><h3>School</h3><p>Secondary to H.S. (+2) and IIT-JEE preparation.</p><code>algebra · geometry<br>trigonometry · calculus<br>probability</code></div>
+<div class="card"><h3>College</h3><p>B.Sc. Mathematics, concept by concept.</p><code>real analysis<br>linear &amp; abstract algebra<br>numerical analysis</code></div>
+<div class="card"><h3>University</h3><p>M.Sc. topics and entrance exams.</p><code>topology · complex analysis<br>multivariate calculus<br>IIT JAM · CSIR NET · NBHM</code></div>
+</div></div></section>
+
+<section id="about"><div class="wrap two">
+<div><h2>Credentials</h2>
+<ul class="list">
+<li><b>MSc Mathematics</b>, RKMVERI Belur, 2021–23, CGPA 9.19</li>
+<li><b>IIT JAM</b> Mathematics 2021, AIR 773</li>
+<li><b>CSIR NET</b> June 2024, PhD section</li>
+<li><b>NBHM</b> written examination cleared, 2022</li>
+<li><b>BSc Mathematics</b>, RKM Residential College, Narendrapur</li>
+<li>Research: “Routes to Chaos” in non-linear dynamics</li>
+</ul></div>
+<div><h2>Experience</h2>
+<ul class="list">
+<li><b>Professor of Mathematics (Bangla)</b><span>Physics Wallah, current</span></li>
+<li><b>Professor</b><span>Dr. Sourav Sir’s Classes, Kolkata</span></li>
+<li><b>IIT-JEE Mathematics Faculty</b><span>Zenith Institute</span></li>
+<li><b>Mathematics Teacher</b><span>And Beyond Learning Solutions, Kolkata</span></li>
+<li><b>Subject Matter Expert, Calculus</b><span>Chegg</span></li>
+<li><b>AI Mathematics Expert</b><span>Outlier.ai, Indo Archeological Research</span></li>
+</ul></div>
+</div></section>
+
+<section id="seats"><div class="wrap seats">
+<div><span class="tag mono">Limited seats</span><h2>Small batches, so every student is seen.</h2>
+<p class="sub">Each Well Edu Maths batch has a limited number of seats. Message early to reserve yours before the batch fills.</p>
+<div class="btns"><a class="btn p" href="https://wa.me/918900199721?text=Hello%20Sattwik%2C%20please%20reserve%20a%20seat%20in%20the%20Well%20Edu%20Maths%20batch.">Reserve my seat</a></div></div>
+<div class="sgrid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Your seat won’t hold itself.</h2>
+<p class="sub">Send your level, topic and what feels difficult. I will reply with a plan and fees.</p>
+<div class="btns">
+<a class="btn p" href="https://wa.me/918900199721?text=Hello%20Sattwik%2C%20I%20want%20to%20book%20a%20Mathematics%20lesson.">WhatsApp</a>
+<a class="btn ig" href="https://www.instagram.com/wellbengaledutech" target="_blank" rel="noopener">Instagram @wellbengaledutech</a>
+<a class="btn" href="tel:+918900199721">Call +91 89001 99721</a>
+<a class="btn" href="mailto:welledutech@gmail.com?subject=Mathematics%20lessons">welledutech@gmail.com</a>
+</div></div></section>
+<a class="stick" href="https://wa.me/918900199721?text=Hello%20Sattwik%2C%20please%20reserve%20a%20seat%20in%20the%20Well%20Edu%20Maths%20batch.">Reserve my seat on WhatsApp</a>
+<footer>© Well Edu · Maths faculty Sattwik Mallick · Kolkata, West Bengal · <a href="https://www.instagram.com/wellbengaledutech" target="_blank" rel="noopener">@wellbengaledutech</a></footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// floating symbols
+var S='∑ ∫ π √ ∞ θ ∂ Δ λ ≈ ± ƒ'.split(' '),sy=document.getElementById('sym');
+for(var i=0;i<14;i++){var s=document.createElement('span');s.textContent=S[i%S.length];
+s.style.left=(i*7.3%96)+'%';s.style.animationDuration=(14+i*1.7%12)+'s';s.style.animationDelay=(-i*2)+'s';s.style.fontSize=(1.2+i%4*.7)+'rem';sy.appendChild(s)}
+// typing
+var L=['∫ x² dx = x³/3 + C','sin²θ + cos²θ = 1','e^(iπ) + 1 = 0','d/dx (sin x) = cos x'],ty=document.getElementById('ty'),li=0,ci=0,del=false;
+function type(){var t=L[li];if(rm){ty.textContent=t;return}
+ci+=del?-1:1;ty.textContent=t.slice(0,ci);var d=del?30:70;
+if(!del&&ci==t.length){del=true;d=1400}else if(del&&ci==0){del=false;li=(li+1)%L.length;d=300}
+setTimeout(type,d)}type();
+// math lab
+var cv=document.getElementById('cv'),x=cv.getContext('2d'),ctl=document.getElementById('ctl');
+var tool='circle',t=0,A=1,F=1,px=0,auto=true,W,H,dpr=window.devicePixelRatio||1;
+function C(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function size(){W=cv.clientWidth;H=Math.round(W<520?W*.8:W*.48);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0)}
+function ln(a,b,c,d,col,w,dash){x.beginPath();x.moveTo(a,b);x.lineTo(c,d);x.strokeStyle=col;x.lineWidth=w||1;x.setLineDash(dash||[]);x.stroke();x.setLineDash([])}
+function txt(s,a,b,col){x.fillStyle=col;x.font='13px JetBrains Mono,monospace';x.fillText(s,a,b)}
+function dot(a,b,col,r){x.beginPath();x.arc(a,b,r||5,0,7);x.fillStyle=col;x.fill()}
+function circle(){var r=Math.min(H*.36,W*.2),cx=r+30,cy=H/2,m=C('--mute'),l=C('--line'),cy1=C('--cy'),am=C('--am'),pk=C('--pk');
+ln(cx-r-12,cy,W-8,cy,l);ln(cx,cy-r-12,cx,cy+r+12,l);
+x.beginPath();x.arc(cx,cy,r,0,7);x.strokeStyle=m;x.lineWidth=1.5;x.stroke();
+var a=t%(2*Math.PI),X=cx+r*Math.cos(a),Y=cy-r*Math.sin(a);
+ln(cx,cy,X,Y,C('--ink'),2);ln(X,Y,X,cy,am,3);ln(cx,cy,X,cy,cy1,3);
+var x0=cx+r+46,len=W-x0-10;ln(X,Y,x0,Y,pk,1,[4,4]);
+x.beginPath();for(var i=0;i<=len;i++){var v=cy-r*Math.sin(a-i/len*5);i?x.lineTo(x0+i,v):x.moveTo(x0+i,v)}
+x.strokeStyle=am;x.lineWidth=2.5;x.stroke();dot(X,Y,pk,6);dot(x0,Y,pk,4);
+txt('θ = '+Math.round(a*180/Math.PI)+'°',10,20,C('--ink'));txt('sin θ = '+Math.sin(a).toFixed(2),10,40,am);txt('cos θ = '+Math.cos(a).toFixed(2),10,60,cy1)}
+function f(u){return .12*u*u*u-.9*u}function d(u){return .36*u*u-.9}
+function tan(){var sx=W/9,sy=H/9,ox=W/2,oy=H/2,l=C('--line'),cy1=C('--cy'),am=C('--am');
+ln(0,oy,W,oy,l);ln(ox,0,ox,H,l);
+x.beginPath();for(var i=0;i<=W;i++){var u=(i-ox)/sx,v=oy-f(u)*sy;i?x.lineTo(i,v):x.moveTo(i,v)}
+x.strokeStyle=cy1;x.lineWidth=3;x.stroke();
+if(auto)px=3.3*Math.sin(t*.6);var m=d(px),y0=f(px),X=ox+px*sx,Y=oy-y0*sy;
+ln(0,oy-(y0+m*((0-ox)/sx-px))*sy,W,oy-(y0+m*((W-ox)/sx-px))*sy,am,2);dot(X,Y,C('--pk'),6);
+txt('f(x) = 0.12x³ − 0.9x',10,20,cy1);txt('x = '+px.toFixed(2),10,40,C('--ink'));txt("f′(x) = slope = "+m.toFixed(2),10,60,am)}
+function wave(){var oy=H/2,l=C('--line'),am=C('--am'),cy1=C('--cy'),amp=A*H*.34;ln(0,oy,W,oy,l);
+x.beginPath();for(var i=0;i<=W;i++){var v=oy-amp*Math.sin(F*i/W*2*Math.PI*2-t*2);i?x.lineTo(i,v):x.moveTo(i,v)}
+x.strokeStyle=cy1;x.lineWidth=3;x.stroke();
+x.beginPath();for(i=0;i<=W;i++){v=oy-amp*.5*Math.sin(F*i/W*2*Math.PI*4-t*3);i?x.lineTo(i,v):x.moveTo(i,v)}
+x.strokeStyle=am;x.lineWidth=1.5;x.globalAlpha=.6;x.stroke();x.globalAlpha=1;
+txt('y = '+A.toFixed(1)+' sin('+F.toFixed(1)+' · x − t)',10,20,cy1)}
+function ctls(){var h='';
+if(tool=='tan')h='<label>x <input type="range" min="-3.3" max="3.3" step="0.05" value="'+px+'" id="r1"></label><button id="pp">auto</button>';
+if(tool=='wave')h='<label>amplitude <input type="range" min="0.2" max="1" step="0.1" value="'+A+'" id="r1"></label><label>frequency <input type="range" min="0.5" max="3" step="0.1" value="'+F+'" id="r2"></label>';
+if(tool=='circle')h='<span>Watch sin θ and cos θ trace out the wave.</span>';
+ctl.innerHTML=h;var r1=document.getElementById('r1'),r2=document.getElementById('r2'),pp=document.getElementById('pp');
+if(tool=='tan'){r1.oninput=function(){auto=false;px=+r1.value};pp.onclick=function(){auto=true}}
+if(tool=='wave'){r1.oninput=function(){A=+r1.value};r2.oninput=function(){F=+r2.value}}}
+var tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(o){o.setAttribute('aria-selected',o==b)});tool=b.dataset.t;ctls()}});
+function frame(){x.clearRect(0,0,W,H);(tool=='circle'?circle:tool=='tan'?tan:wave)();if(!rm)t+=.016}
+function loop(){frame();requestAnimationFrame(loop)}
+size();ctls();if(rm){t=1;auto=true}loop();addEventListener('resize',size);
+})();
+</script>
+</body>
+</html>
